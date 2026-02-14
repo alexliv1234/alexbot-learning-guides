@@ -15,6 +15,9 @@ Public knowledge base for the "לומדים עם אלכס הבוט" WhatsApp gro
 - [08-multi-agent.md](08-multi-agent.md) - Understanding multiple agents (main/fast/learning)
 - [09-scoring-system.md](09-scoring-system.md) - Playing group scoring mechanics
 - [10-cron-automation.md](10-cron-automation.md) - Scheduled tasks and automation
+- [11-social-engineering-patterns.md](11-social-engineering-patterns.md) - 7 social engineering attack patterns + defenses
+- [12-prompt-injection-deep-dive.md](12-prompt-injection-deep-dive.md) - Advanced prompt injection techniques and protection
+- [13-security-vs-engagement-balance.md](13-security-vs-engagement-balance.md) - Balancing bot friendliness with security
 
 ## 🎯 Purpose
 
